@@ -1,3 +1,3 @@
 # MR.ANDERSON-privacy policy-giveaway
-privacy policy
+
 By participating in this giveaway, you agree that we may collect and use your Steam username solely for the purpose of administering the giveaway. The Steam username is used only to identify participants and to contact the winner directly via Steam. No passwords, payment information, or other sensitive personal data will be collected. Your information will not be sold, shared, or used for marketing purposes. It will only be used to select the winner and deliver the 100 € gift card prize. After the giveaway has ended and the prize has been delivered, any collected personal data will be deleted within a reasonable period of time. Participation in this giveaway is completely voluntary, and by entering, you agree to this use of your information.
